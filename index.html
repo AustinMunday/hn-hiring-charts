@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fifteen years of "Ask HN: Who is hiring?"</title>
+<meta name="description" content="94,807 job posts from every monthly Hacker News hiring thread since 2011, charted. Salary disclosure, hiring volume, remote vs onsite, and where the jobs were.">
+<meta property="og:title" content="Fifteen years of Ask HN: Who is hiring?">
+<meta property="og:description" content="94,807 job posts from every monthly HN hiring thread since 2011, charted.">
+<meta property="og:image" content="charts/1-salary-disclosure.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  :root{ --hn:#ff6600; --paper:#f6f6ef; --ink:#111; --grey:#6b6b66; --rule:#e2e0d6;
+         --card:#fff; }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);
+       font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+       -webkit-font-smoothing:antialiased}
+  .bar{background:var(--hn);height:10px}
+  main{max-width:760px;margin:0 auto;padding:0 22px 90px}
+  header{padding:56px 0 8px}
+  .eyebrow{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--grey);
+           font-weight:700}
+  h1{font-size:clamp(30px,6vw,46px);line-height:1.12;letter-spacing:-.02em;margin:16px 0 0}
+  .standfirst{font-size:clamp(17px,2.4vw,20px);color:#3f3f3c;margin:18px 0 0}
+  .byline{margin-top:22px;font-size:14px;color:var(--grey);border-top:1px solid var(--rule);
+          padding-top:16px}
+  .byline a{color:var(--hn)}
+  h2{font-size:clamp(21px,3.4vw,26px);letter-spacing:-.015em;margin:56px 0 6px;
+     padding-top:22px;border-top:1px solid var(--rule)}
+  h3{font-size:17px;margin:34px 0 6px}
+  p{margin:14px 0}
+  a{color:#0b5bd3}
+  figure{margin:26px 0 8px}
+  figure img{width:100%;height:auto;display:block;border:1px solid var(--rule);
+             background:#fff}
+  figcaption{font-size:14px;color:var(--grey);margin-top:10px}
+  .key{background:var(--card);border:1px solid var(--rule);padding:20px 22px;margin:26px 0}
+  .key ul{margin:0;padding-left:20px}
+  .key li{margin:7px 0}
+  table{width:100%;border-collapse:collapse;font-size:15px;margin:18px 0}
+  th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--rule)}
+  th{font-size:13px;letter-spacing:.05em;text-transform:uppercase;color:var(--grey)}
+  td.n{text-align:right;font-variant-numeric:tabular-nums}
+  code{background:#eceadf;padding:1px 5px;border-radius:3px;font-size:14px}
+  .caveat{border-left:3px solid var(--hn);padding:2px 0 2px 16px;margin:22px 0;
+          color:#3f3f3c}
+  footer{margin-top:64px;padding-top:20px;border-top:1px solid var(--rule);font-size:14px;
+         color:var(--grey)}
+  .files{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+  .files a{display:inline-block;background:var(--card);border:1px solid var(--rule);
+           padding:6px 11px;font-size:13px;text-decoration:none;color:#333}
+  .files a:hover{border-color:var(--hn);color:var(--hn)}
+</style>
+</head>
+<body>
+<div class="bar"></div>
+<main>
+
+<header>
+  <div class="eyebrow">Hacker News · 2011–2026</div>
+  <h1>Fifteen years of “Ask HN: Who is hiring?”</h1>
+  <p class="standfirst">Every monthly thread since April 2011. 185 threads, 94,807 job
+     posts, no gaps. Here is what changed.</p>
+  <p class="byline">By <a href="https://x.com/AustinMundayTV">@AustinMundayTV</a> ·
+     Data and code below · Charts are CC-BY, reuse them with credit</p>
+</header>
+
+<div class="key">
+  <ul>
+    <li><b>Salary disclosure is not a steady rise.</b> It hit 10% in 2018, collapsed to
+        4.1% in 2020, and only passed its old peak in 2023.</li>
+    <li><b>Hiring volume never recovered.</b> Down 66% from the 2021 peak and flat at
+        2014 levels for three years.</li>
+    <li><b>Hybrid finally caught onsite</b>, going from 0.6% of posts in 2019 to 21% now.</li>
+    <li><b>Tech did not leave the Bay, it left the suburbs.</b> Mountain View, Palo Alto
+        and Menlo Park fell from 9.2% of posts to 1.0%, monotonically.</li>
+    <li><b>Three in five posts now mention AI</b>, up from a flat 17% before 2022.</li>
+  </ul>
+</div>
+
+<h2>Startups only name a salary when they have to</h2>
+<p>This is the chart I could not find anywhere else. Plenty of people have measured
+   salary disclosure in a single month; nobody seems to have run it across the full
+   fifteen years. The shape is the interesting part, because it is not the monotone
+   rise you would expect.</p>
+
+<figure>
+  <img src="charts/1-salary-disclosure.png" alt="Line chart of the share of HN job posts stating pay, 2011 to 2026, rising to 10% in 2018, falling to 4.1% in 2020, then rising to about 25%.">
+</figure>
+
+<table>
+  <thead><tr><th>Year</th><th class="n">Posts</th><th class="n">Stated pay</th></tr></thead>
+  <tbody>
+    <tr><td>2011</td><td class="n">1,959</td><td class="n">0.5%</td></tr>
+    <tr><td>2015</td><td class="n">7,259</td><td class="n">2.1%</td></tr>
+    <tr><td>2018</td><td class="n">9,687</td><td class="n">10.1%</td></tr>
+    <tr><td>2020</td><td class="n">7,120</td><td class="n">4.1%</td></tr>
+    <tr><td>2023</td><td class="n">4,172</td><td class="n">12.3%</td></tr>
+    <tr><td>2026</td><td class="n">2,234</td><td class="n">24.8%</td></tr>
+  </tbody>
+</table>
+
+<p>The 2020 collapse is the part worth arguing about. Disclosure fell through the
+   period when candidates had the most leverage, and climbed once the market turned
+   and pay-transparency laws started landing: Colorado in 2021, New York and
+   California in 2023. I am showing the correlation, not claiming the causation.</p>
+
+<div class="caveat">
+  <b>How this was measured.</b> Extractor precision is <b>98.9%</b> (94 of 95
+  hand-checked positives), with the second round of 40 scored after the extractor was
+  frozen. Estimated recall is 93–97%, from a separate audit of 70 hand-read hard
+  negatives. Earlier attempts were wrong in both directions: a loose regex counted
+  <code>$5m seed</code> and <code>650K users</code> as pay, and a strict one missed
+  <code>$150-$180</code>, <code>55k€ - 70k€</code> and hourly rates.
+</div>
+
+<h2>The hiring market never came back</h2>
+<p>No extraction involved. This is a count of top-level posts per thread, which is
+   exact for all fifteen years.</p>
+<figure>
+  <img src="charts/2-hiring-volume.png" alt="Monthly count of HN job posts, peaking at 972 in May 2018, high through 2021, then falling to about 330 per month and staying flat.">
+</figure>
+<p>Peak was 972 companies in a single month (May 2018), with 2021 the biggest year at
+   857 per month. It now sits around 330 and has been flat there for three years,
+   which is roughly where it was in 2014.</p>
+
+<h2>Hybrid finally caught onsite</h2>
+<figure>
+  <img src="charts/3-work-mode.png" alt="Share of HN job posts describing remote, onsite and hybrid work from 2015 to 2026. Remote peaks above 80% in 2022; hybrid rises from near zero to about 21%.">
+</figure>
+<div class="caveat">
+  <b>Why this chart starts in late 2015.</b> The pipe-delimited post format
+  (<code>Company | Role | City | REMOTE | …</code>) was adopted between June and
+  December 2015. Before that, most posts state no work mode at all. A remote-vs-onsite
+  chart starting in 2011 would be measuring template adoption, not the labour market.
+  Work-mode extraction is 95.4% accurate on 65 hand-labelled held-out posts.
+</div>
+
+<h2>Tech did not leave the Bay. It left the suburbs.</h2>
+<figure>
+  <img src="charts/4-cities.png" alt="Share of HN job posts naming San Francisco, New York and the Valley suburbs. The suburbs fall from 9.2% to 1.0%; San Francisco dips and recovers; New York draws level.">
+</figure>
+<p>San Francisco dipped hard and then recovered. Mountain View, Palo Alto and Menlo
+   Park did not: they fell from 9.2% of posts to 1.0% and never came back. New York
+   has now drawn level with San Francisco. City extraction is 96.4% precision and
+   100% recall on 65 hand-labelled posts.</p>
+
+<h2>Three in five posts now mention AI</h2>
+<figure>
+  <img src="charts/5-ai-mentions.png" alt="Share of HN job posts mentioning AI, ML or LLM. Flat near 17% until 2022, then rising steeply to about 58%.">
+</figure>
+<p>This is a <b>mention</b> rate, not a count of AI roles, and the distinction matters.
+   A frontend job asking for “engineers already using AI in real workflows” is counted
+   here. Read it as how far the vocabulary has spread, not how many AI jobs exist.</p>
+
+<h2>Method, and what I left out</h2>
+<p>Threads were enumerated through the Algolia HN Search API
+   (<code>tags=story,author_whoishiring</code>) and each thread's full comment tree
+   pulled in one request from <code>/api/v1/items/&lt;id&gt;</code>. The full corpus is
+   185 threads and takes under five minutes to fetch.</p>
+<h3>Three things that will bite you if you redo this</h3>
+<p><b>Three months are not under the <code>whoishiring</code> account.</b> July 2011,
+   April 2015 and May 2015 were posted by other users.</p>
+<p><b>December 2011 has two threads with the same title.</b> The
+   <code>whoishiring</code> one has 4 comments; the real one has 251. Always take the
+   max-comment thread per month.</p>
+<p><b>Algolia drops roughly 6% of comments</b> versus the Firebase API, being dead and
+   flagged ones. Consistent enough for trends, wrong for absolute counts.</p>
+<h3>Deliberately not charted</h3>
+<p>Programming language and framework trends. At least six live sites already track
+   that from this same corpus, one of them auto-updating across the full fifteen years,
+   and I had nothing to add.</p>
+<h3>Limits</h3>
+<p>The unit is the post, not the job: one post can list six roles in four cities.
+   August 2026 is a partial month and is excluded from the annual figures. “Mentions a
+   salary” means a pay figure is present, not that it is accurate or that the role was
+   filled at it.</p>
+
+<h2>Data</h2>
+<p>Everything behind every chart, including the hand-labelled salary sample so you can
+   check the extractor yourself.</p>
+<div class="files">
+  <a href="data/salary.csv">salary.csv</a>
+  <a href="data/salary_labels.csv">salary_labels.csv</a>
+  <a href="data/volume.csv">volume.csv</a>
+  <a href="data/workmode.csv">workmode.csv</a>
+  <a href="data/cities.csv">cities.csv</a>
+  <a href="data/ai_mentions.csv">ai_mentions.csv</a>
+  <a href="FINDINGS.md">FINDINGS.md</a>
+</div>
+
+<footer>
+  Charts by <a href="https://x.com/AustinMundayTV">@AustinMundayTV</a>. Source data is
+  public Hacker News content via the Algolia API. If you spot an error in the method,
+  I would rather hear it than not.
+</footer>
+
+</main>
+</body>
+</html>
